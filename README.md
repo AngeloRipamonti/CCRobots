@@ -1,0 +1,1 @@
+Questo robot è stato programmato per un progetto scolastico di [ccrobots.org](https://ccrobots.org/home/index.html).
